@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Phone Showroom</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="register">إنشاء حساب</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="phone_list_title">معرض الموبايلات</string>
+    <string name="add_to_cart">إضافة إلى السلة</string>
+    <string name="specifications">المواصفات</string>
+    <string name="price">السعر</string>
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="have_account">لديك حساب بالفعل؟</string>
+</resources>
